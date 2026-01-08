@@ -1,0 +1,33 @@
+body{
+    background-color: grey;
+    font-family: sans-serif;
+}
+#main{
+    background-color: aqua;
+    /* border: 2px solid red; */
+    width: 45%;
+    margin: 0 auto;
+    height: 700px;
+    border-radius: 10px;
+    background-color: #FFFFFF;
+}
+#content{
+    /* border:  solid rebeccapurple; */
+}px
+.heading{
+    display: flex;
+}
+.span1{
+    font-size: 32px;
+    font-weight: 600;
+}
+.span2{
+        padding: 10px;
+    font-size: 22px;
+    color: #1342EA;
+    font-weight: 600;
+}
+.detail{
+    display: flex;
+    flex-direction: column;
+}

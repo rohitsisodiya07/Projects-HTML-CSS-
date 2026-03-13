@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Registration Form</title>
+</head>
+<body>
+    <header>
+        <h1>University Registration Form</h1>
+        <p>Please Fill Out The Form Below To Register</p>
+    </header><hr>
+    <main>
+        <form>
+            <h2>Personal Details</h2>
+            <label for="firstname">First Name :</label>
+            <input type="text" name="firstname" id="firstname" required> <br><br>
+
+            <label for="lastname">Last Name :</label>
+            <input type="text" name="lastname" id="lastname" required> <br><br>
+
+            <label for="dob">Date of Birth :</label>
+            <input type="date" name="dob" id="dob" required> <br>
+
+            <h4>Gender :</h4>
+
+            <input type="radio" name="gender" id="male" value="male">
+            <label for="male">Male</label>
+
+            <input type="radio" name="gender" id="female" value="female">
+            <label for="female">Female</label>
+
+            <input type="radio" name="gender" id="other" value="male">
+            <label for="other">Other</label><br><br>
+
+            <label>Upload Your Photo:</label>
+            <input type="file" name="file" required><hr>
+
+            <h2>Contact Information</h2>
+
+            <label for="email">Email Address : </label>
+            <input type="email" name="email" id="email" placeholder="you@gmail.com" required><br><br>
+            
+            <label for="number">Email Address : </label>
+            <input type="number" name="number" id="number" placeholder="e.g., 9876543210"><br><br>
+            
+            <label for="address">Mailing Address : </label><br>
+            <textarea name="address" id="address" placeholder="Street Address, City, State, Zip Code" cols="25" rows="4"></textarea><hr>
+
+            <h2>Academic Information</h2><br>
+            <label for="course">Choose a Course:</label>
+            <select name="course" id="course" required>
+                <option value="BCA">BCA</option>
+                <option value="MCA">MCA</option>
+                <option value="BSC">BSC</option>
+                <option value="B-TECH">B-TECH</option>
+            </select><br>
+            
+            <h3>ExtraCurricular Interests:</h3>
+            <input type="checkbox" name="interest" id="Sports" value="Sports">
+            <label for="Sports">Sports</label><br>
+
+            <input type="checkbox" name="interest" id="Music & Arts" value="Music & Arts">
+            <label for="Music & Arts">Music & Arts</label><br>
+
+            <input type="checkbox" name="interest" id="techonolgy" value="techonolgy clubs">
+            <label for="techonolgy">Techonolgy Clubs</label><br><br>
+            
+            <h2>Create Your Account</h2>
+            <label for="password">Create a Password:</label>
+            <input type="password" name="password" id="password"><br><br>
+            
+            <label for="question">Security Question</label>
+            <select name="question" id="question" required>
+                <option value="hero">Favorite Hero</option>
+                <option value="cricketer">Favorite Cricketer</option>
+                <option value="sports">Favorite Sports</option>
+            </select>
+            <input type="text" name="answer"><br><br>
+
+            <button type="submit">Submit</button><br><br>
+            <button type="reset">Clear Form</button>
+            
+            
+            
+            
+        </form>
+    </main>
+</body>
+</html>

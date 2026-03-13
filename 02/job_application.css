@@ -12,7 +12,7 @@ body{
     background-color: #FFFFFF;
 }
 #content{
-    /* border:  solid rebeccapurple; */
+    border:  solid rebeccapurple;
 }px
 .heading{
     display: flex;
